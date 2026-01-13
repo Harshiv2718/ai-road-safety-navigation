@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+env/
+
+# IDE configs
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model & training outputs
+*.pt
+runs/
+road_graph.pkl
+road_map.html
+
+# Large datasets
+DataSet/
+Merger/images/
+
+# OS files
+.DS_Store
+Thumbs.db
